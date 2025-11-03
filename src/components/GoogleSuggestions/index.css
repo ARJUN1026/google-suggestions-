@@ -1,0 +1,58 @@
+/* Write your CSS here */
+.main-con {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+}
+
+.google_suggestions-con {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+.google-img {
+  width: 150px;
+  margin-bottom: 30px;
+}
+
+.search-input-suggestions-con {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  padding: 10px 0;
+}
+
+.search-input-con {
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  border-bottom: 1px solid #bfbfbf;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.search-input {
+  flex-grow: 1;
+  border: none;
+  font-size: 16px;
+  color: #475569;
+  outline: none;
+  padding: 8px 0;
+}
+
+.suggestion-items {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
